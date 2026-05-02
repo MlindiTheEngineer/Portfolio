@@ -1,0 +1,5 @@
+PLACEHOLDER FOR PROFILE IMAGE
+
+Add your profile photo here as "profile.png" (PNG format, recommended size: 400x400px or larger)
+
+The site will display a fallback avatar if no image is present.
